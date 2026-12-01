@@ -401,20 +401,20 @@ Table S5,W=60 H=1 skill A / C / bias [CI] / f%,"+1.17 / +4.99 / +3.81 [+1.51, +6
 Table S5,W=60 H=3 skill A / C / bias [CI] / f%,"-0.53 / +6.15 / +6.68 [+4.05, +9.34] / 56.4",window_depth_sensitivity.csv
 Table S5,W=60 H=6 skill A / C / bias [CI] / f%,"+0.00 / +8.60 / +8.60 [+4.56, +12.88] / 55.7",window_depth_sensitivity.csv
 Suppl. S9,Spearman correlation of bias with exposure (9 cases),0.72 (p=0.030),window_depth_sensitivity.csv
-Sect. 4.4 / Fig. 5,ridge runs with displaced rows,1817,injection_mixture_table.csv
-Sect. 4.4 / Fig. 5,"median bias, exposure (0.0, 0.1]",-0.0309,injection_mixture_table.csv
-Sect. 4.4 / Fig. 5,"median bias, exposure (0.1, 0.2]",0.0869,injection_mixture_table.csv
-Sect. 4.4 / Fig. 5,"median bias, exposure (0.2, 0.3]",0.1397,injection_mixture_table.csv
-Sect. 4.4 / Fig. 5,"median bias, exposure (0.3, 0.4]",0.2622,injection_mixture_table.csv
-Sect. 4.4 / Fig. 5,"median bias, exposure (0.4, 0.5]",0.3885,injection_mixture_table.csv
-Sect. 4.4 / Fig. 5,"median bias, exposure (0.5, 0.6]",0.9494,injection_mixture_table.csv
-Sect. 4.4 / Fig. 5,"median bias, exposure (0.6, 0.7]",1.4472,injection_mixture_table.csv
-Sect. 4.4 / Fig. 5,"median bias, exposure (0.7, 0.8]",1.9664,injection_mixture_table.csv
-Sect. 4.4 / Fig. 5,"median bias, exposure (0.8, 1.0]",3.9874,injection_mixture_table.csv
-Sect. 4.4 / Fig. 5,FEW-LONG median f / f_design / rho_p / rho_m / bias,0.088 / 0.054 / 1.221 / 1.231 / -0.031,injection_mixture_table.csv
-Sect. 4.4 / Fig. 5,MANY-SHORT median f / f_design / rho_p / rho_m / bias,0.694 / 1.000 / 1.013 / 0.966 / 2.128,injection_mixture_table.csv
-Sect. 4.4 / Fig. 5,MEDIUM median f / f_design / rho_p / rho_m / bias,0.338 / 0.380 / 1.055 / 1.037 / 0.244,injection_mixture_table.csv
-Sect. 4.4 / Fig. 5,Spearman correlation of f_design with f,0.90,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,ridge runs with displaced rows,1817,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,"median bias, exposure (0.0, 0.1]",-0.0309,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,"median bias, exposure (0.1, 0.2]",0.0869,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,"median bias, exposure (0.2, 0.3]",0.1397,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,"median bias, exposure (0.3, 0.4]",0.2622,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,"median bias, exposure (0.4, 0.5]",0.3885,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,"median bias, exposure (0.5, 0.6]",0.9494,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,"median bias, exposure (0.6, 0.7]",1.4472,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,"median bias, exposure (0.7, 0.8]",1.9664,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,"median bias, exposure (0.8, 1.0]",3.9874,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,FEW-LONG median f / f_design / rho_p / rho_m / bias,0.088 / 0.054 / 1.221 / 1.231 / -0.031,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,MANY-SHORT median f / f_design / rho_p / rho_m / bias,0.694 / 1.000 / 1.013 / 0.966 / 2.128,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,MEDIUM median f / f_design / rho_p / rho_m / bias,0.338 / 0.380 / 1.055 / 1.037 / 0.244,injection_mixture_table.csv
+Sect. 4.5 / Fig. 5,Spearman correlation of f_design with f,0.90,injection_mixture_table.csv
 Sect. 3.5 / Table S4,"Clark-West p-value, maximum over the 18 cases",0.001,clark_west.csv
 Sect. 3.5 / Table S4,"D1 ZephIR (contiguous) H=1 CW stat / p, gap-aware | naive",14.96 / 6.18e-51 | 14.96 / 6.18e-51,clark_west.csv
 Sect. 3.5 / Table S4,"D1 ZephIR (contiguous) H=10 CW stat / p, gap-aware | naive",7.23 / 2.47e-13 | 7.23 / 2.47e-13,clark_west.csv
@@ -455,12 +455,12 @@ Sect. 5.2,D3 W=60 H=1 exposure %,64.94,exposure_by_window.csv
 Sect. 5.2,D3 W=60 H=6 exposure %,67.55,exposure_by_window.csv
 Sect. 5.2,D3 W=144 H=1 exposure %,89.32,exposure_by_window.csv
 Sect. 5.2,D3 W=144 H=6 exposure %,90.0,exposure_by_window.csv
-Table 4 / Table S7,"D3 XGBoost H=1 n input-only / target-crossing; rho_p, rho_m input-only; rho_p, rho_m target-crossing; C-D = input + target","4034 / 146; 1.186, 1.161; 2.985, 3.007; +1.02 = +1.27 (input-only) -0.25 (target-crossing)",composition_by_lead_time.csv
-Table 4 / Table S7,"D3 Ridge H=1 n input-only / target-crossing; rho_p, rho_m input-only; rho_p, rho_m target-crossing; C-D = input + target","4034 / 146; 1.186, 1.170; 2.985, 2.945; +0.89 = +0.82 (input-only) +0.06 (target-crossing)",composition_by_lead_time.csv
-Table 4 / Table S7,"D3 XGBoost H=3 n input-only / target-crossing; rho_p, rho_m input-only; rho_p, rho_m target-crossing; C-D = input + target","3854 / 404; 1.177, 1.119; 2.148, 1.996; +3.62 = +2.92 (input-only) +0.70 (target-crossing)",composition_by_lead_time.csv
-Table 4 / Table S7,"D3 Ridge H=3 n input-only / target-crossing; rho_p, rho_m input-only; rho_p, rho_m target-crossing; C-D = input + target","3854 / 404; 1.177, 1.132; 2.148, 2.046; +2.67 = +2.25 (input-only) +0.42 (target-crossing)",composition_by_lead_time.csv
-Table 4 / Table S7,"D3 XGBoost H=6 n input-only / target-crossing; rho_p, rho_m input-only; rho_p, rho_m target-crossing; C-D = input + target","3272 / 672; 1.198, 1.117; 1.645, 1.541; +4.22 = +3.81 (input-only) +0.42 (target-crossing)",composition_by_lead_time.csv
-Table 4 / Table S7,"D3 Ridge H=6 n input-only / target-crossing; rho_p, rho_m input-only; rho_p, rho_m target-crossing; C-D = input + target","3272 / 672; 1.198, 1.123; 1.645, 1.573; +3.67 = +3.55 (input-only) +0.12 (target-crossing)",composition_by_lead_time.csv
+Sect. 4.3 / Table S7,"D3 XGBoost H=1 n input-only / target-crossing; rho_p, rho_m input-only; rho_p, rho_m target-crossing; C-D = input + target","4034 / 146; 1.186, 1.161; 2.985, 3.007; +1.02 = +1.27 (input-only) -0.25 (target-crossing)",composition_by_lead_time.csv
+Sect. 4.3 / Table S7,"D3 Ridge H=1 n input-only / target-crossing; rho_p, rho_m input-only; rho_p, rho_m target-crossing; C-D = input + target","4034 / 146; 1.186, 1.170; 2.985, 2.945; +0.89 = +0.82 (input-only) +0.06 (target-crossing)",composition_by_lead_time.csv
+Sect. 4.3 / Table S7,"D3 XGBoost H=3 n input-only / target-crossing; rho_p, rho_m input-only; rho_p, rho_m target-crossing; C-D = input + target","3854 / 404; 1.177, 1.119; 2.148, 1.996; +3.62 = +2.92 (input-only) +0.70 (target-crossing)",composition_by_lead_time.csv
+Sect. 4.3 / Table S7,"D3 Ridge H=3 n input-only / target-crossing; rho_p, rho_m input-only; rho_p, rho_m target-crossing; C-D = input + target","3854 / 404; 1.177, 1.132; 2.148, 2.046; +2.67 = +2.25 (input-only) +0.42 (target-crossing)",composition_by_lead_time.csv
+Sect. 4.3 / Table S7,"D3 XGBoost H=6 n input-only / target-crossing; rho_p, rho_m input-only; rho_p, rho_m target-crossing; C-D = input + target","3272 / 672; 1.198, 1.117; 1.645, 1.541; +4.22 = +3.81 (input-only) +0.42 (target-crossing)",composition_by_lead_time.csv
+Sect. 4.3 / Table S7,"D3 Ridge H=6 n input-only / target-crossing; rho_p, rho_m input-only; rho_p, rho_m target-crossing; C-D = input + target","3272 / 672; 1.198, 1.123; 1.645, 1.573; +3.67 = +3.55 (input-only) +0.12 (target-crossing)",composition_by_lead_time.csv
 Sect. 4.5 / Table S6,"D3 XGBoost W=15 H=1 D-B / C-D / train rows A, C","+0.12 / +0.79 / 21000, 30284",window_depth_channels.csv
 Sect. 4.5 / Table S6,"D3 Ridge W=15 H=1 D-B / C-D / train rows A, C","+0.03 / +0.65 / 21000, 30284",window_depth_channels.csv
 Sect. 4.5 / Table S6,"D3 XGBoost W=15 H=3 D-B / C-D / train rows A, C","+0.68 / +2.26 / 20305, 30336",window_depth_channels.csv
