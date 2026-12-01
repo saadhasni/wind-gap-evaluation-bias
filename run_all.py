@@ -33,6 +33,7 @@ STEPS = [
     (12, 'exposure_check.py', False),
     (13, 'mixture_check.py', False),
     (14, 'injection_mixture_check.py', False),
+    (15, 'make_fig_gap_example.py', False),
     (15, 'regen_fig1_v2.py', False),
     (15, 'regen_fig2_v2.py', False),
     (15, 'regen_fig3_v2.py', False),

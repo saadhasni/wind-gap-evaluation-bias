@@ -1,6 +1,6 @@
-# Evaluation bias from data gaps in short-term wind speed forecasting: scoring versus training effects
+# How data gaps distort the evaluation of short-term wind speed forecasts
 
-Code and pipeline for the paper "Evaluation bias from data gaps in short-term wind speed forecasting: scoring versus training effects" (M. S. Hasni, A. Khalid, H. Ayoob, A. A. Arslan, M. Khalid).
+Code and pipeline for the paper "How data gaps distort the evaluation of short-term wind speed forecasts" (M. S. Hasni, A. Khalid, H. Ayoob, A. A. Arslan, M. Khalid).
 
 This repository reproduces every table, figure, and reported number in the manuscript and its
 supplementary material, plus the released output they refer to, starting from the raw public data.
@@ -54,22 +54,22 @@ to its supplementary material.
 | 1 | `knmi_auto.py` | raw KNMI downloads into `knmi_*/` folders | ~1 hr/platform |
 | 2 | `make_data_section.py` | Table 1, seven-day excerpt (`fig_data_overview.png`) | minutes |
 | 3 | `make_knmi_table.py` | KNMI record statistics (`knmi_record_statistics.csv`) | minutes |
-| 4 | `run_artifact_aligned.py` | **Table 3**, columns A, C and C − A with its interval (main result); block-bootstrap sensitivity | minutes |
-| 5 | `run_artifact_decompose.py` | **Table 3**, columns D, D − B and C − D (training-set effect and scoring bias), for gradient boosting and ridge (`artifact_decomposition.csv`); decomposition figure (`fig_s3_decomposition.pdf`) | minutes |
+| 4 | `run_artifact_aligned.py` | **Table 3**: skill of runs A (gap-aware) and D (gap-ignoring) and the difference D − A with its interval (main result); block-bootstrap sensitivity | minutes |
+| 5 | `run_artifact_decompose.py` | **Table 3**: training effect C − B and scoring bias D − C, for gradient boosting and ridge (`artifact_decomposition.csv`); decomposition figure (`fig_s3_decomposition.pdf`) | minutes |
 | 6 | `run_artifact_audit.py` | calendar-alignment audit (Supplementary Section S2) | minutes |
 | 7 | `run_model_generalisation_aligned.py` | **Table S1** and the model-family results of Sect. 4.1, including the LSTM (`model_generalisation_aligned.csv`) | ~20 min (LSTM is slow) |
 | 8 | `run_rolling_origin_aligned.py` | **Table S2** and the rolling-origin results of Sect. 4.1 | ~15 min |
-| 9 | `run_gap_profile.py` | **Table S3**, data for **Fig. 3** (`gap_profile_summary.csv`), pre-gap variability test (`gap_context_fig.pdf`) | ~30 min |
+| 9 | `run_gap_profile.py` | **Table S3**, data for **Fig. S3** (`gap_profile_summary.csv`), pre-gap variability test (`gap_context_fig.pdf`) | ~30 min |
 | - | `run_interpolation_sensitivity.py` | interpolation-policy sensitivity (Sect. 2, Supplementary Section S2) | minutes |
 | 10 | `run_gap_injection.py` | injection results (`gap_injection_v3_results.csv`) | ~2 hours |
 | 11 | `make_injection_summary.py` | **Table 5** and Supplementary Section S5 (from the injection CSV) | seconds |
 | 12 | `exposure_check.py` | checks Eq. (1) against the pipeline's valid-origin counts (`exposure_check.csv`), **Fig. S1** (`Figure_exposure.pdf`) | seconds |
-| 13 | `mixture_check.py` | **Table 4**, columns *f*, *ρ* and C − D (`mixture_table.csv`, from steps 4 and 5), **Fig. 2** (`Figure_5.pdf`) | seconds |
+| 13 | `mixture_check.py` | **Table 4** (*f*, *ρ* and the scoring bias D − C; `mixture_table.csv`, from steps 4 and 5), **Fig. 3** (`Figure_5.pdf`) | seconds |
 | 14 | `injection_mixture_check.py` | exposure and error inflation in the injected runs (`injection_mixture_table.csv`, from step 10), **Fig. 5** (`Figure_7.pdf`) | seconds |
-| 15 | `regen_fig1_v2.py`, `regen_fig2_v2.py`, `regen_fig3_v2.py` | **Figs. 1, 3 and 4** as vector PDFs (`Figure_1.pdf`, `Figure_2.pdf`, `Figure_3.pdf`); Fig. 3 from `gap_profile_summary.csv`, Fig. 4 from `gap_injection_v3_results.csv`, Fig. 1 needs no data | seconds |
+| 15 | `make_fig_gap_example.py`, `regen_fig1_v2.py`, `regen_fig2_v2.py`, `regen_fig3_v2.py` | **Figs. 1, 2, S3 and 4** as vector PDFs (`Figure_gap_example.pdf`, `Figure_1.pdf`, `Figure_2.pdf`, `Figure_3.pdf`); Fig. 1 from D3, Fig. S3 from `gap_profile_summary.csv`, Fig. 4 from `gap_injection_v3_results.csv`, Fig. 2 needs no data | seconds |
 | 16 | `run_window_depth.py` | **Table S5** and Sect. 4.5 (`window_depth_sensitivity.csv`), **Fig. S2** (`Figure_window_depth.pdf`) | hours |
 | 17 | `run_clark_west.py` | **Table S4**: Clark-West p-values for the A and C arms of Table 3 (`clark_west.csv`; refits the XGBoost models of step 4, Sect. 3.5) | minutes |
-| 18 | `run_channel_robustness.py` | D3 only: the scoring bias split into displaced rows whose target crosses a gap and rows where only the input window does (`composition_by_lead_time.csv`; last column of **Table 4**, **Table S7**), and the Table 3 decomposition repeated at W = 15, 30 and 60 (`window_depth_channels.csv`; Sect. 4.5, **Table S6**) | ~10 min |
+| 18 | `run_channel_robustness.py` | D3 only: the scoring bias split into extra forecasts whose target crosses a gap and those where only the input window does (`composition_by_lead_time.csv`; Sect. 4.3, **Table S7**), and the Table 3 decomposition repeated at W = 15, 30 and 60 (`window_depth_channels.csv`; Sect. 4.5, **Table S6**) | ~10 min |
 | 19 | `run_robustness.py` | **Table S8** and Sect. 4.1: the Table 3 difference refit with ten XGBoost seeds, a nine-setting hyperparameter grid, and settings tuned on a validation block at the end of the gap-aware training set and applied to both arms (`robustness_seeds.csv`, `robustness_grid.csv`, `robustness_summary.csv`) | long (about 460 XGBoost refits) |
 | 20 | `make_paper_numbers.py` | `paper_numbers.csv`: numbers quoted in the text, collected from the CSVs (run last) | seconds |
 
@@ -77,13 +77,22 @@ The figure files keep their original names, which no longer follow the figure nu
 
 | File | Figure in the paper |
 |---|---|
-| `Figure_1.pdf` | Fig. 1 (the four configurations) |
-| `Figure_5.pdf` | Fig. 2 (error inflation and scoring bias) |
-| `Figure_2.pdf` | Fig. 3 (error by distance from a gap) |
+| `Figure_gap_example.pdf` | Fig. 1 (one outage in D3 and the forecast times it removes) |
+| `Figure_1.pdf` | Fig. 2 (the four configurations) |
+| `Figure_5.pdf` | Fig. 3 (error inflation and scoring bias) |
 | `Figure_3.pdf` | Fig. 4 (controlled gap injection) |
 | `Figure_7.pdf` | Fig. 5 (exposure and bias in the injected runs) |
-| `Figure_exposure.pdf` | Fig. S1 (origins kept by the gap-aware protocol) |
+| `Figure_exposure.pdf` | Fig. S1 (forecast times kept by the gap-aware protocol) |
 | `Figure_window_depth.pdf` | Fig. S2 (protocol difference against window depth) |
+| `Figure_2.pdf` | Fig. S3 (error by distance from a gap) |
+
+**Names in the code.** The paper calls the two ways of handling gaps *gap-aware* and
+*gap-ignoring*; the code and result files call them `honest` and `naive`. The paper labels the
+four runs A, B, C, D in the order of its Table 2, while the code and `artifact_decomposition.csv`
+name the last two the other way round: the paper's run C is the code's D, and the paper's run D is
+the code's C. The paper's training effect C − B is `bias_training`, its scoring bias D − C is
+`bias_composition`, and its total D − A is `bias_total`. Keys in `paper_numbers.csv` use the
+code's letters.
 
 ### One command, tests and checksums
 
@@ -110,7 +119,7 @@ python -m pytest tests -q
 `sha256sum -c data/CHECKSUMS.sha256` confirms you have the same files (on Windows, run it in
 Git Bash; on macOS use `shasum -a 256 -c`).
 
-`make_figs_2_3.py` is the earlier figure script (it produced the PNG versions of Fig. 1 and
+`make_figs_2_3.py` is the earlier figure script (it produced the PNG versions of the four-configuration figure and
 the supplementary skill figure) and is kept for the audit trail.
 
 The full feature specification is defined in `final_pipeline.py`. Some scripts also write
@@ -136,7 +145,7 @@ check that its W = 60 run reproduces the Table 3 bias.
 
 **A note on steps 13 and 14.** The "exact formula" column of `mixture_table.csv` and the
 `bias_hat` column of `injection_mixture_table.csv` reproduce the measured bias by construction
-(Eq. 3 is an accounting identity, see Sect. 3.4). They check the implementation; the
+(Eq. 2 is an accounting identity, see Sect. 3.4). They check the implementation; the
 informative columns are the exposure `f` and the error ratios `rho_p` and `rho_m`.
 
 ## Repository layout
@@ -155,19 +164,20 @@ informative columns are the exposure `f` and the error ratios `rho_p` and `rho_m
 |-- run_artifact_audit.py          # calendar-alignment audit (Section S2)
 |-- run_model_generalisation_aligned.py   # Table S1, LSTM results
 |-- run_rolling_origin_aligned.py  # Table S2
-|-- run_gap_profile.py             # Table S3, data for Fig. 3, pre-gap test
+|-- run_gap_profile.py             # Table S3, data for Fig. S3, pre-gap test
 |-- run_interpolation_sensitivity.py  # interpolation-policy sensitivity
 |-- run_gap_injection.py           # injection runs (long-running)
 |-- make_injection_summary.py      # Table 5
 |-- exposure_check.py              # Eq. (1) check, Fig. S1
-|-- mixture_check.py               # Table 4, Fig. 2
+|-- mixture_check.py               # Table 4, Fig. 3
 |-- injection_mixture_check.py     # injected-run exposure table, Fig. 5
 |-- run_window_depth.py            # Table S5, Fig. S2 (long-running)
 |-- run_clark_west.py              # Table S4, Clark-West p-values
-|-- run_channel_robustness.py      # Tables S6 and S7, last column of Table 4
+|-- run_channel_robustness.py      # Tables S6 and S7
 |-- run_robustness.py              # Table S8: Table 3 difference across seeds, a grid and tuned settings
 |-- tests/                         # unit tests on synthetic data (pytest)
-|-- regen_fig1_v2.py, regen_fig2_v2.py, regen_fig3_v2.py   # Figs. 1, 3 and 4 (vector PDF)
+|-- make_fig_gap_example.py        # Fig. 1 (vector PDF, from D3)
+|-- regen_fig1_v2.py, regen_fig2_v2.py, regen_fig3_v2.py   # Figs. 2, S3 and 4 (vector PDF)
 |-- make_figs_2_3.py               # earlier figure script (audit trail)
 |-- make_paper_numbers.py          # numbers quoted in the text
 |-- *.csv                          # result files, one per script above
