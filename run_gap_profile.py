@@ -63,8 +63,8 @@ OUT_FIG = os.path.join(HERE, 'gap_profile_fig.pdf')
 OUT_FIG_PAPER = os.path.join(HERE, 'gap_profile_fig_paper.pdf')
 OUT_FIG_CTX = os.path.join(HERE, 'gap_context_fig.pdf')
 DECOMP_CSV = os.path.join(HERE, 'artifact_decomposition.csv')
-# composition channel (XGBoost) quoted in the paper, used only as fallback
-PAPER_COMPOSITION_D3 = {1: 1.21, 3: 2.96, 6: 4.16}
+# scoring bias (XGBoost, Table 3) quoted in the paper, used only if the CSV is absent
+PAPER_COMPOSITION_D3 = {1: 1.02, 3: 3.62, 6: 4.22}
 
 
 def naive_features(series):
@@ -555,7 +555,7 @@ def main():
     print('=' * 88)
     # (a) D3 d=1 ratio vs composition channel
     comp = {}
-    src = 'paper values (+1.21, +2.96, +4.16; artifact_decomposition.csv absent)'
+    src = 'paper values (+1.02, +3.62, +4.22; artifact_decomposition.csv absent)'
     if os.path.exists(DECOMP_CSV):
         dc = pd.read_csv(DECOMP_CSV)
         dc = dc[dc.dataset.str.startswith('D3')]

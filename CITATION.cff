@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "wind-gap-evaluation-bias: code for 'Evaluation bias from data gaps in short-term wind speed forecasting: scoring versus training effects'"
+title: "wind-gap-evaluation-bias: code for 'How data gaps distort the evaluation of short-term wind speed forecasts'"
 type: software
 doi: "10.5281/zenodo.22734490"
 repository-code: "https://github.com/saadhasni/wind-gap-evaluation-bias"

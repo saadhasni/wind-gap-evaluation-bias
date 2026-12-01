@@ -65,7 +65,7 @@ def draw(d, stem):
     b.plot([0, 1], [0, 1], color='k', lw=0.8)
     b.text(0.03, 0.93, f'Spearman {spearmanr(d.f_design, d.f)[0]:.2f}', fontsize=7,
            transform=b.transAxes)
-    b.set_xlabel('Design exposure, Eq. (6)', fontsize=8)
+    b.set_xlabel('Approximate exposure (Sect. 3.4)', fontsize=8)
     b.set_ylabel('Measured exposure f', fontsize=8)
     b.set_title('(b) Exposure from gap design', fontsize=8.5, fontweight='bold', pad=3)
     b.legend(fontsize=6.5, frameon=False, loc='lower right', markerscale=2)
@@ -80,7 +80,7 @@ def draw(d, stem):
     c.axhline(1, color='k', lw=0.8)
     c.set_xticks(x)
     c.set_xticklabels(['Few-long', 'Medium', 'Many-short'], fontsize=7)
-    c.set_ylabel('Median error ratio, displaced / valid', fontsize=8)
+    c.set_ylabel('Median RMSE ratio, extra / gap-free', fontsize=8)
     c.set_title('(c) Error inflation', fontsize=8.5, fontweight='bold', pad=3)
     c.legend(fontsize=7, frameon=False, loc='upper right')
     c.set_xlim(-0.5, 2.5)

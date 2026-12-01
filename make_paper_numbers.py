@@ -264,18 +264,18 @@ if wd is not None:
         f"{rho:.2f} (p={p:.3f})", 'window_depth_sensitivity.csv')
 im = load('injection_mixture_table.csv')
 if im is not None:
-    add('Sect. 4.4 / Fig. 5', 'ridge runs with displaced rows', len(im),
+    add('Sect. 4.5 / Fig. 5', 'ridge runs with displaced rows', len(im),
         'injection_mixture_table.csv')
     cuts = [0, .1, .2, .3, .4, .5, .6, .7, .8, 1.0]
     med = im.groupby(pd.cut(im['f'], cuts), observed=True)['bias'].median()
     for k, v in med.items():
-        add('Sect. 4.4 / Fig. 5', f'median bias, exposure {k}', v, 'injection_mixture_table.csv')
+        add('Sect. 4.5 / Fig. 5', f'median bias, exposure {k}', v, 'injection_mixture_table.csv')
     for c, g2 in im.groupby('condition'):
-        add('Sect. 4.4 / Fig. 5', f'{c} median f / f_design / rho_p / rho_m / bias',
+        add('Sect. 4.5 / Fig. 5', f'{c} median f / f_design / rho_p / rho_m / bias',
             ' / '.join(f"{g2[col].median():.3f}"
                        for col in ('f', 'f_design', 'rho_p', 'rho_m', 'bias')),
             'injection_mixture_table.csv')
-    add('Sect. 4.4 / Fig. 5', 'Spearman correlation of f_design with f',
+    add('Sect. 4.5 / Fig. 5', 'Spearman correlation of f_design with f',
         f"{stats.spearmanr(im['f_design'], im['f'])[0]:.2f}",
         'injection_mixture_table.csv')
 
@@ -296,11 +296,11 @@ if ew is not None:
         add('Sect. 5.2', f"{r['dataset']} W={int(r['W'])} H={int(r['H'])} exposure %",
             r['exposure_pct'], 'exposure_by_window.csv')
 
-# Table 4 (last column) / Table S7: scoring bias split by lead time
+# Sect. 4.3 / Table S7: scoring bias split by lead time
 lt = load('composition_by_lead_time.csv')
 if lt is not None:
     for _, r in lt.iterrows():
-        add('Table 4 / Table S7',
+        add('Sect. 4.3 / Table S7',
             f"D3 {r['model']} H={r['horizon']} n input-only / target-crossing; "
             f"rho_p, rho_m input-only; rho_p, rho_m target-crossing; C-D = input + target",
             f"{int(r['n_input_only'])} / {int(r['n_target_crossing'])}; "

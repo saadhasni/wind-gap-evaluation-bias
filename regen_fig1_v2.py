@@ -11,7 +11,7 @@ matplotlib.rcParams['font.family'] = 'DejaVu Sans'
 matplotlib.rcParams['hatch.linewidth'] = 0.6
 
 GREEN = '#2e9e78'      # rows retained by the gap-aware protocol
-BLUE = '#2f6fb5'       # rows retained by the naive protocol
+BLUE = '#2f6fb5'       # rows used by the gap-ignoring protocol
 GREY = '#c3c7cc'       # rows discarded after a gap
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -33,10 +33,10 @@ def main(stem=os.path.join(HERE, 'Figure_1')):
     bar_h = 0.46
 
     rows = [
-        ('A (gap-aware)', 'gap-aware features', 'gap-valid | gap-valid', True),
-        ('B',             'naive features',     'gap-valid | gap-valid', True),
-        ('D',             'naive features',     'naive | gap-valid',     False),
-        ('C (naive)',     'naive features',     'naive | all rows',      False),
+        ('A (gap-aware)',    'gap-aware inputs',    'gap-free | gap-free', True),
+        ('B',                'gap-ignoring inputs', 'gap-free | gap-free', True),
+        ('C',                'gap-ignoring inputs', 'all | gap-free',      False),
+        ('D (gap-ignoring)', 'gap-ignoring inputs', 'all | all',           False),
     ]
 
     for i, (name, sub, right, aware_train) in enumerate(rows):
@@ -60,9 +60,9 @@ def main(stem=os.path.join(HERE, 'Figure_1')):
                              facecolor='white', edgecolor='#9aa0a6',
                              linewidth=0.6, linestyle='-'))
                 continue
-            if name.startswith('C'):
+            if name.startswith('D'):
                 colour = BLUE
-            elif name == 'D':
+            elif name == 'C':
                 colour = BLUE if train_side else (GREY if kind == 'post_gap' else GREEN)
             else:
                 colour = GREY if kind == 'post_gap' else GREEN
@@ -86,16 +86,18 @@ def main(stem=os.path.join(HERE, 'Figure_1')):
     ax.text(split_x + 0.15, 4.12,
             'test period (same calendar window for all runs)',
             ha='left', fontsize=F_HEAD)
+    ax.text(13.7, 3.86, 'trained on | scored on', ha='left', va='bottom',
+            fontsize=F_SIDE, color='#777777', style='italic')
 
-    ax.text(-1.9, -0.55, 'B \u2212 A  =  feature contamination', fontsize=F_EQ)
-    ax.text(3.7, -0.55, 'D \u2212 B  =  training-set effect', fontsize=F_EQ)
-    ax.text(9.5, -0.55, 'C \u2212 D  =  scoring bias (composition)', fontsize=F_EQ)
-    ax.text(-1.9, -0.95, 'C \u2212 A  =  total protocol difference', fontsize=F_EQ,
+    ax.text(-1.9, -0.55, 'B \u2212 A  =  input effect', fontsize=F_EQ)
+    ax.text(3.7, -0.55, 'C \u2212 B  =  training effect', fontsize=F_EQ)
+    ax.text(9.5, -0.55, 'D \u2212 C  =  scoring bias', fontsize=F_EQ)
+    ax.text(-1.9, -0.95, 'D \u2212 A  =  total protocol difference', fontsize=F_EQ,
             fontweight='bold')
 
-    handles = [mpatches.Patch(facecolor=GREEN, label='gap-valid rows retained'),
-               mpatches.Patch(facecolor=BLUE, label='all rows retained (naive)'),
-               mpatches.Patch(facecolor=GREY, label='rows discarded after a gap'),
+    handles = [mpatches.Patch(facecolor=GREEN, label='gap-free forecasts used'),
+               mpatches.Patch(facecolor=BLUE, label='all forecasts used (gap-ignoring)'),
+               mpatches.Patch(facecolor=GREY, label='forecast times lost after a gap'),
                mpatches.Patch(facecolor='white', edgecolor='#9aa0a6',
                               label='gap in record'),
                mpatches.Patch(facecolor='white', edgecolor='#555555',
