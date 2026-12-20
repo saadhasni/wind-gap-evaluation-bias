@@ -90,3 +90,11 @@ are logged as E5; from order 61 onwards, Elsevier records are skipped and logged
 screening. Screening continues in the same random order until 60 studies with full text are
 included. The survey therefore covers open-access studies whose full text is published by MDPI,
 Frontiers, Copernicus or IEEE, or posted on arXiv.
+
+## Note on screening (2026-12-20), recorded before analysis
+- Two pilot studies (orders 68 and 132) came up again in the random order. They were coded
+  afresh with the final sheet and count like any other sampled study; the pilot sheet is not
+  used for them.
+- Two Copernicus records (orders 89 and 141) are hosted on journal sites the survey's network
+  could not reach (gmd.copernicus.org, asr.copernicus.org). They are logged as E5.
+- The 60th inclusion was reached at order 144; records after it were not screened.
