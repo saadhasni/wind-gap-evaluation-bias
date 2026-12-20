@@ -6,7 +6,7 @@ order,openalex,doi,route,title,stage,decision,reason
 5,W4353064733,10.3390/app13064042,direct,A Deep Learning Framework for Day Ahead Wind Power Short-Term Prediction,title/abstract,include,
 6,W4407177234,10.1016/j.lana.2025.101010,elsevier-api,"Time series forecasting of Valley fever infection in Maricopa County, AZ using LSTM",title/abstract,exclude,E3 disease
 7,W4313334731,10.1016/j.aej.2022.12.015,elsevier-api,Prediction of energy consumption in campus buildings using long short-term memory,title/abstract,exclude,E3 building energy
-8,W4293733570,10.1109/access.2022.3202970,direct,Short Term Wind Speed Prediction Based on VMD and DBN Combined Model Optimized by Improved Sparrow Intelligent Algorithm,title/abstract,include,
+8,W4293733570,10.1109/access.2022.3202970,direct,Short Term Wind Speed Prediction Based on VMD and DBN Combined Model Optimized by Improved Sparrow Intelligent Algorithm,full text,exclude,E5 full text not retrievable (open-access link broken)
 9,W4318484572,10.3390/jmse11020292,direct,Electric Consumption Forecast for Ships Using Multivariate Bayesian Optimization-SE-CNN-LSTM,title/abstract,exclude,E3 ship load
 10,W4382398121,10.1016/j.energy.2023.128289,elsevier-api,"A D-stacking dual-fusion, spatio-temporal graph deep neural network based on a multi-integrated overlay for short-term wind-farm cluster power multi-step prediction",title/abstract,include,
 11,W4415898261,10.1016/j.ejrh.2025.102900,elsevier-api,An explainable AI-based approach for estimating potential evapotranspiration in ungauged areas,title/abstract,exclude,E3 evapotranspiration
