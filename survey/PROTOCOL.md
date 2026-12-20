@@ -81,3 +81,12 @@ are not covered.
 
 ## Outputs
 `population.csv`, `frame.csv`, `screening.csv`, `coding.csv`, `pilot_coding.csv`, `summary.md`.
+
+## Amendment 2 (2026-12-20): Elsevier route unavailable
+Elsevier's API refused the authors' key ("Requestor configuration settings insufficient"),
+which happens for accounts not linked to a subscribing institution. Records with the
+`elsevier-api` route are therefore not retrievable. Included Elsevier records already screened
+are logged as E5; from order 61 onwards, Elsevier records are skipped and logged as E5 without
+screening. Screening continues in the same random order until 60 studies with full text are
+included. The survey therefore covers open-access studies whose full text is published by MDPI,
+Frontiers, Copernicus or IEEE, or posted on arXiv.

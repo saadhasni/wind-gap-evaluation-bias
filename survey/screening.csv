@@ -8,7 +8,7 @@ order,openalex,doi,route,title,stage,decision,reason
 7,W4313334731,10.1016/j.aej.2022.12.015,elsevier-api,Prediction of energy consumption in campus buildings using long short-term memory,title/abstract,exclude,E3 building energy
 8,W4293733570,10.1109/access.2022.3202970,direct,Short Term Wind Speed Prediction Based on VMD and DBN Combined Model Optimized by Improved Sparrow Intelligent Algorithm,full text,exclude,E5 full text not retrievable (open-access link broken)
 9,W4318484572,10.3390/jmse11020292,direct,Electric Consumption Forecast for Ships Using Multivariate Bayesian Optimization-SE-CNN-LSTM,title/abstract,exclude,E3 ship load
-10,W4382398121,10.1016/j.energy.2023.128289,elsevier-api,"A D-stacking dual-fusion, spatio-temporal graph deep neural network based on a multi-integrated overlay for short-term wind-farm cluster power multi-step prediction",title/abstract,include,
+10,W4382398121,10.1016/j.energy.2023.128289,elsevier-api,"A D-stacking dual-fusion, spatio-temporal graph deep neural network based on a multi-integrated overlay for short-term wind-farm cluster power multi-step prediction",full text,exclude,E5 full text not retrievable (Elsevier API refused)
 11,W4415898261,10.1016/j.ejrh.2025.102900,elsevier-api,An explainable AI-based approach for estimating potential evapotranspiration in ungauged areas,title/abstract,exclude,E3 evapotranspiration
 12,W4321496601,10.3390/atmos14030430,direct,"Medium- and Long-Term Wind-Power Forecasts, Considering Regional Similarities",title/abstract,exclude,E4 medium/long-term horizon
 13,W4321373404,10.3390/atmos14020405,direct,A Hybrid Deep Learning Model for Air Quality Prediction Based on the Time–Frequency Domain Relationship,title/abstract,exclude,E3 air quality
@@ -16,33 +16,33 @@ order,openalex,doi,route,title,stage,decision,reason
 15,W4294849894,10.1016/j.aosl.2022.100274,elsevier-api,Subseasonal reversal of haze pollution over the North China Plain,title/abstract,exclude,E3 haze
 16,W4387837770,10.1016/j.apenergy.2024.122840,direct,Improving probabilistic wind speed forecasting using M-Rice distribution and spatial data integration,title/abstract,include,
 17,W7116778963,10.3390/sym18010011,direct,"Comparative Deep Learning Models for Short-Term Wind Power Forecasting: A Real-World Case Study from Tokat Wind Farm, Türkiye",title/abstract,include,
-18,W3164840604,10.3390/math9111178,direct,A Fuzzy Seasonal Long Short-Term Memory Network for Wind Power Forecasting,title/abstract,include,
+18,W3164840604,10.3390/math9111178,direct,A Fuzzy Seasonal Long Short-Term Memory Network for Wind Power Forecasting,full text,exclude,E4 monthly data
 19,W4400235282,10.1016/j.prime.2024.100667,elsevier-api,Accurate short-term GHI forecasting using a novel temporal convolutional network model,title/abstract,exclude,E3 solar irradiance
 20,W3206000925,10.3390/app11209441,direct,Performance Evaluation of Linear and Nonlinear Models for Short-Term Forecasting of Tropical-Storm Winds,title/abstract,include,
 21,W3206659314,10.3390/en14206500,direct,A Hybrid GA–PSO–CNN Model for Ultra-Short-Term Wind Power Forecasting,title/abstract,include,
 22,W4388676657,10.1109/access.2023.3332919,direct,Improved Short-Term Wind Power Forecasts: Low-Latency Feedback Error Correction Using Ramp Prediction and Data From Nearby Farms,title/abstract,include,
 23,W4413427684,10.3390/en18174477,direct,Temporal-Alignment Cluster Identification and Relevance-Driven Feature Refinement for Ultra-Short-Term Wind Power Forecasting,title/abstract,include,
-24,W4404539856,10.1016/j.asej.2024.103150,elsevier-api,Wind power forecasting using optimized LSTM by attraction–repulsion optimization algorithm,title/abstract,include,
+24,W4404539856,10.1016/j.asej.2024.103150,elsevier-api,Wind power forecasting using optimized LSTM by attraction–repulsion optimization algorithm,full text,exclude,E5 full text not retrievable (Elsevier API refused)
 25,W4390512291,10.1016/j.renene.2023.119934,direct,AIRU-WRF: A physics-guided spatio-temporal wind forecasting model and its application to the U.S. Mid Atlantic offshore wind energy areas,title/abstract,include,
 26,W4400042032,10.3390/en17133158,direct,Comparative Analysis of Machine Learning Techniques in Predicting Wind Power Generation: A Case Study of 2018–2021 Data from Guatemala,title/abstract,include,
 27,W4405107098,10.3390/electronics13234829,direct,MIVNDN: Ultra-Short-Term Wind Power Prediction Method with MSDBO-ICEEMDAN-VMD-Nons-DCTransformer Net,title/abstract,include,
 28,W3194510768,10.3390/en14165196,direct,A Machine Learning-Based Gradient Boosting Regression Approach for Wind Power Production Forecasting: A Step towards Smart Grid Environments,title/abstract,include,
 29,W4281762502,10.3389/fenrg.2022.920835,direct,Research on Ultra-Short-Term Prediction Model of Wind Power Based on Attention Mechanism and CNN-BiGRU Combined,title/abstract,include,
-30,W4200052800,10.1016/j.renene.2021.12.100,elsevier-api,"Short-term offshore wind power forecasting - A hybrid model based on Discrete Wavelet Transform (DWT), Seasonal Autoregressive Integrated Moving Average (SARIMA), and deep-learning-based Long Short-Term Memory (LSTM)",title/abstract,include,
+30,W4200052800,10.1016/j.renene.2021.12.100,elsevier-api,"Short-term offshore wind power forecasting - A hybrid model based on Discrete Wavelet Transform (DWT), Seasonal Autoregressive Integrated Moving Average (SARIMA), and deep-learning-based Long Short-Term Memory (LSTM)",full text,exclude,E5 full text not retrievable (Elsevier API refused)
 31,W4285733910,10.3390/su14148705,direct,Wind Speed Prediction Model Based on Improved VMD and Sudden Change of Wind Speed,title/abstract,include,
 32,W4391559356,10.3390/wind4010003,direct,"An Ensemble Approach to Short-Term Wind Speed Predictions Using Stochastic Methods, Wavelets and Gradient Boosting Decision Trees",title/abstract,include,
-33,W4385470738,10.1016/j.enconman.2023.117440,elsevier-api,Towards smart energy management for community microgrids: Leveraging deep learning in probabilistic forecasting of renewable energy sources,title/abstract,include,
+33,W4385470738,10.1016/j.enconman.2023.117440,elsevier-api,Towards smart energy management for community microgrids: Leveraging deep learning in probabilistic forecasting of renewable energy sources,full text,exclude,E5 full text not retrievable (Elsevier API refused)
 34,W3126303965,10.3390/s21030983,direct,Efficient Wind Speed Forecasting for Resource-Constrained Sensor Devices,title/abstract,include,
 35,W4406985727,10.3390/en18030652,direct,Probabilistic Forecasting of Provincial Regional Wind Power Considering Spatio-Temporal Features,title/abstract,include,
 36,W4400227445,10.1016/j.epsr.2024.110771,direct,Asset bundling for hierarchical forecasting of wind power generation,title/abstract,include,
 37,W4393867010,10.3389/fmars.2024.1379303,direct,Is climate change modifying the behavior of sea turtles? The particular case of the loggerhead turtle in the Alboran Sea,title/abstract,exclude,E3 ecology
-38,W4304961053,10.1016/j.egyr.2022.09.171,elsevier-api,Prediction of ultra-short-term wind power based on CEEMDAN-LSTM-TCN,title/abstract,include,
-39,W4389248575,10.1016/j.heliyon.2023.e23071,elsevier-api,A widely applicable and robust LightGBM - Artificial neural network forecasting model for short-term wind power density,title/abstract,include,
+38,W4304961053,10.1016/j.egyr.2022.09.171,elsevier-api,Prediction of ultra-short-term wind power based on CEEMDAN-LSTM-TCN,full text,exclude,E5 full text not retrievable (Elsevier API refused)
+39,W4389248575,10.1016/j.heliyon.2023.e23071,elsevier-api,A widely applicable and robust LightGBM - Artificial neural network forecasting model for short-term wind power density,full text,exclude,E5 full text not retrievable (Elsevier API refused)
 40,W4399360251,10.1016/j.eswa.2024.124286,elsevier-api,A complementary fused method using GRU and XGBoost models for long-term solar energy hourly forecasting,title/abstract,exclude,E3 solar
-41,W7116382915,10.1016/j.epsr.2025.112659,elsevier-api,A dual channel fusion method for wind power prediction based on graph attention network and wavelet convolutional neural network,title/abstract,include,
+41,W7116382915,10.1016/j.epsr.2025.112659,elsevier-api,A dual channel fusion method for wind power prediction based on graph attention network and wavelet convolutional neural network,full text,exclude,E5 full text not retrievable (Elsevier API refused)
 42,W4402930654,10.3390/s24196254,direct,Temporally Correlated Deep Learning-Based Horizontal Wind-Speed Prediction,title/abstract,include,
-43,W3196699852,10.1016/j.ijepes.2021.107502,elsevier-api,An ultra-short-term wind speed forecasting model based on time scale recognition and dynamic adaptive modeling,title/abstract,include,
-44,W4410216781,10.1016/j.ijepes.2025.110703,elsevier-api,A hybrid model for short-term offshore wind power prediction combining Kepler optimization algorithm with variational mode decomposition and stochastic configuration networks,title/abstract,include,
+43,W3196699852,10.1016/j.ijepes.2021.107502,elsevier-api,An ultra-short-term wind speed forecasting model based on time scale recognition and dynamic adaptive modeling,full text,exclude,E5 full text not retrievable (Elsevier API refused)
+44,W4410216781,10.1016/j.ijepes.2025.110703,elsevier-api,A hybrid model for short-term offshore wind power prediction combining Kepler optimization algorithm with variational mode decomposition and stochastic configuration networks,full text,exclude,E5 full text not retrievable (Elsevier API refused)
 45,W4321496992,10.3390/app13052796,direct,"Prediction of Air Quality Combining Wavelet Transform, DCCA Correlation Analysis and LSTM Model",title/abstract,exclude,E3 air quality
 46,W4382133882,10.3390/en16134922,direct,Predictions for Bending Strain at the Tower Bottom of Offshore Wind Turbine Based on the LSTM Model,title/abstract,exclude,E3 structural load
 47,W4387957447,10.3390/pr11113072,direct,Optimal Scheduling Strategy of Wind Farm Active Power Based on Distributed Model Predictive Control,title/abstract,exclude,E3 control/scheduling
