@@ -1,0 +1,5 @@
+dataset,gaps_filled_30min,start,end,grid_steps,rows,missing_pct,segments,median_gap_steps,longest_gap_steps
+D4 SDWPF turbine 24,True,2020-01-01 00:10:00,2020-09-01 23:50:00,35279,34993,0.81,4,34.0,238
+D5 Turkey SCADA T1,True,2018-01-01 00:00:00,2018-12-31 23:50:00,52560,50549,3.83,19,18.5,625
+D4 SDWPF turbine 24 [no filling],False,2020-01-01 00:10:00,2020-09-01 23:50:00,35279,34935,0.98,62,1.0,238
+D5 Turkey SCADA T1 [no filling],False,2018-01-01 00:00:00,2018-12-31 23:50:00,52560,50530,3.86,33,5.5,625

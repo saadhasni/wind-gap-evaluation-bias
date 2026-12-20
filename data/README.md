@@ -55,6 +55,37 @@ to the repository root (the folder containing the scripts).
   (39,195 rows, 10-minute). The hourly file in the same record is not used.
 - **Where it goes:** `onshore/` (exactly one `*10min*.csv` file).
 
+## D4 — SDWPF wind farm SCADA, turbine 24 (literature record)
+
+- **Source:** J. Zhou et al., "SDWPF: A Dataset for Spatial Dynamic Wind Power Forecasting
+  over a Large Turbine Array," figshare, version 2, https://doi.org/10.6084/m9.figshare.24798654.v2
+  (described in Scientific Data 11, 2024, https://doi.org/10.1038/s41597-024-03427-5).
+  This is the Baidu KDD Cup 2022 dataset used by several studies in the literature survey.
+- **License:** none is given on the figshare record; cite the dataset and the paper.
+- **File used:** `sdwpf_245days_v1.csv` (334,304,460 bytes; figshare MD5
+  `8f0cc58c4b0d0fb809824035d05b4e76`), 134 turbines, 245 days at 10 min.
+- **Series:** nacelle wind speed `Wspd` of turbine 24, the turbine whose share of invalid
+  wind speeds is the median of the 134 (rule in `dataset_adapters.sdwpf_median_turbine`).
+  Invalid = missing, outside 0–45 m/s, or `Wdir` outside ±180° or `Ndir` outside ±720°
+  (the dataset authors' abnormal-value rules that concern wind rather than power).
+- **Calendar:** the file has day numbers, not dates; the loader places day 1 on 2020-01-01.
+  Only time differences are used, so the choice does not affect any result.
+- **Where it goes:** `sdwpf/sdwpf_245days_v1.csv`.
+
+## D5 — Turkish wind turbine SCADA (literature record)
+
+- **Source:** B. Erisen, "Wind Turbine Scada Dataset," Kaggle, 2018,
+  https://www.kaggle.com/datasets/berkerisen/wind-turbine-scada-dataset. Used by several
+  studies in the literature survey.
+- **License:** see the Kaggle record.
+- **File used:** `T1.csv`, one turbine, 2018-01-01 00:00 to 2018-12-31 23:50 at 10 min,
+  50,530 rows (2,030 of 52,560 timestamps missing). Column `Wind Speed (m/s)`.
+- **Checksums:** SHA-256 `f92c33c1cc199756b759fec251eeddc506f35d6a9e47ede034fc3e339a7c46d5`
+  with Windows line endings (3,971,851 bytes) or
+  `19837d3b1bfa20089e23093a51965b30ba2fe3125bfb96285ca25d213b8bdba8` with Unix line
+  endings (3,921,320 bytes). The loader reads either.
+- **Where it goes:** `turkey_scada/T1.csv`.
+
 ## Additional records (six KNMI platforms, for replication and injection)
 
 - **Source:** KNMI Data Platform, `windlidar_nz_wp_platform_10min`, version 1

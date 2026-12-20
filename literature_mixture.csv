@@ -1,0 +1,25 @@
+dataset,model,H,f,measured_bias_C_minus_D,rho_p,rho_m,formula_exact,formula_first_order
+D4 SDWPF turbine 24,XGBoost,1,0.007,-0.01,0.821,0.838,-0.01,-0.01
+D4 SDWPF turbine 24,Ridge,1,0.007,-0.03,0.821,0.871,-0.03,-0.03
+D4 SDWPF turbine 24,XGBoost,3,0.007,-0.11,0.852,1.01,-0.11,-0.11
+D4 SDWPF turbine 24,Ridge,3,0.007,-0.05,0.852,0.93,-0.05,-0.05
+D4 SDWPF turbine 24,XGBoost,6,0.008,-0.1,0.934,1.061,-0.1,-0.1
+D4 SDWPF turbine 24,Ridge,6,0.008,-0.06,0.934,1.015,-0.06,-0.06
+D5 Turkey SCADA T1,XGBoost,1,0.025,0.59,1.425,1.245,0.59,0.603
+D5 Turkey SCADA T1,Ridge,1,0.025,0.04,1.425,1.413,0.04,0.041
+D5 Turkey SCADA T1,XGBoost,3,0.026,0.23,1.213,1.137,0.23,0.233
+D5 Turkey SCADA T1,Ridge,3,0.026,-0.01,1.213,1.216,-0.01,-0.01
+D5 Turkey SCADA T1,XGBoost,6,0.027,0.3,1.313,1.225,0.3,0.305
+D5 Turkey SCADA T1,Ridge,6,0.027,0.1,1.313,1.283,0.1,0.102
+D4 SDWPF turbine 24 [no filling],XGBoost,1,0.112,0.18,0.998,0.983,0.18,0.18
+D4 SDWPF turbine 24 [no filling],Ridge,1,0.112,0.06,0.998,0.993,0.06,0.06
+D4 SDWPF turbine 24 [no filling],XGBoost,3,0.115,-0.3,0.901,0.929,-0.3,-0.294
+D4 SDWPF turbine 24 [no filling],Ridge,3,0.115,-0.3,0.901,0.929,-0.3,-0.294
+D4 SDWPF turbine 24 [no filling],XGBoost,6,0.121,-0.56,0.918,0.965,-0.56,-0.551
+D4 SDWPF turbine 24 [no filling],Ridge,6,0.121,-0.41,0.918,0.954,-0.41,-0.403
+D5 Turkey SCADA T1 [no filling],XGBoost,1,0.03,0.66,1.331,1.154,0.66,0.673
+D5 Turkey SCADA T1 [no filling],Ridge,1,0.03,0.05,1.331,1.318,0.05,0.051
+D5 Turkey SCADA T1 [no filling],XGBoost,3,0.031,0.32,1.146,1.053,0.32,0.323
+D5 Turkey SCADA T1 [no filling],Ridge,3,0.031,0.01,1.146,1.143,0.01,0.01
+D5 Turkey SCADA T1 [no filling],XGBoost,6,0.033,0.42,1.223,1.113,0.42,0.426
+D5 Turkey SCADA T1 [no filling],Ridge,6,0.033,0.12,1.223,1.191,0.12,0.122
