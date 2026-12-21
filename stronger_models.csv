@@ -1,19 +1,19 @@
 dataset,horizon,model,params,skill_A,skill_C,dm_p_A,bias,bias_ci_low,bias_ci_high,ratio_C_over_A,f,n_test_A,n_test_C
-D3 Onshore (many short gaps),1,XGB-change,"{'max_depth': 4, 'min_child_weight': 1000}",2.38,4.66,3.88e-07,2.28,1.28,3.28,1.96,0.552,3394,7574
+D1 ZephIR (contiguous),1,XGB-change,"{'max_depth': 4, 'min_child_weight': 100}",7.79,7.79,1.33e-07,0.0,0.0,0.0,1.0,0.0,2084,2084
+D1 ZephIR (contiguous),1,Ridge-change,{'alpha': 0.1},9.59,9.59,4.41e-12,0.0,0.0,0.0,1.0,0.0,2084,2084
+D1 ZephIR (contiguous),10,XGB-change,"{'max_depth': 2, 'min_child_weight': 1}",2.31,2.31,0.187,0.0,0.0,0.0,1.0,0.0,2073,2073
+D1 ZephIR (contiguous),10,Ridge-change,{'alpha': 1.0},9.52,9.52,5.47e-09,0.0,0.0,0.0,1.0,0.0,2073,2073
+D1 ZephIR (contiguous),30,XGB-change,"{'max_depth': 1, 'min_child_weight': 1000}",3.75,3.75,0.000937,0.0,0.0,0.0,1.0,0.0,2048,2048
+D1 ZephIR (contiguous),30,Ridge-change,{'alpha': 0.1},8.72,8.72,6.26e-07,0.0,0.0,0.0,1.0,0.0,2048,2048
+D2 WFIP3 Buoy (few long gaps),1,XGB-change,"{'max_depth': 2, 'min_child_weight': 1}",0.74,0.87,0.202,0.13,-0.5,0.72,1.18,0.0,5124,5124
+D2 WFIP3 Buoy (few long gaps),1,Ridge-change,{'alpha': 0.1},-0.47,-0.29,0.116,0.18,0.08,0.27,,0.0,5124,5124
+D2 WFIP3 Buoy (few long gaps),3,XGB-change,"{'max_depth': 2, 'min_child_weight': 1000}",0.15,0.04,0.757,-0.12,-0.35,0.13,0.25,0.0,5113,5113
+D2 WFIP3 Buoy (few long gaps),3,Ridge-change,{'alpha': 1000.0},-0.06,-0.09,0.886,-0.03,-0.17,0.11,,0.0,5113,5113
+D2 WFIP3 Buoy (few long gaps),6,XGB-change,"{'max_depth': 2, 'min_child_weight': 100}",0.9,1.18,0.31,0.28,-0.23,0.8,1.31,0.0,5096,5096
+D2 WFIP3 Buoy (few long gaps),6,Ridge-change,{'alpha': 1.0},0.18,0.38,0.815,0.21,-0.24,0.62,2.18,0.0,5096,5096
+D3 Onshore (many short gaps),1,XGB-change,"{'max_depth': 6, 'min_child_weight': 1000}",2.38,4.8,4.61e-07,2.42,1.43,3.45,2.02,0.552,3394,7574
 D3 Onshore (many short gaps),1,Ridge-change,{'alpha': 1000.0},1.98,2.63,1e-07,0.65,0.08,1.29,1.33,0.552,3394,7574
-D3 Onshore (many short gaps),3,XGB-change,"{'max_depth': 2, 'min_child_weight': 1000}",2.11,6.55,0.0141,4.44,2.88,6.06,3.11,0.564,3287,7545
+D3 Onshore (many short gaps),3,XGB-change,"{'max_depth': 6, 'min_child_weight': 1000}",1.75,6.61,0.0555,4.86,3.2,6.52,3.79,0.564,3287,7545
 D3 Onshore (many short gaps),3,Ridge-change,{'alpha': 1000.0},3.29,5.51,2.11e-05,2.22,1.06,3.55,1.68,0.564,3287,7545
-D3 Onshore (many short gaps),6,XGB-change,"{'max_depth': 1, 'min_child_weight': 300}",4.81,8.35,6.07e-05,3.54,1.57,5.73,1.74,0.557,3133,7077
+D3 Onshore (many short gaps),6,XGB-change,"{'max_depth': 1, 'min_child_weight': 300}",4.85,8.34,5.12e-05,3.5,1.55,5.67,1.72,0.557,3133,7077
 D3 Onshore (many short gaps),6,Ridge-change,{'alpha': 1000.0},5.4,8.48,7.48e-06,3.08,1.24,5.18,1.57,0.557,3133,7077
-D4 SDWPF turbine 24,1,XGB-change,"{'max_depth': 4, 'min_child_weight': 1}",-1.39,-1.67,0.00298,-0.28,-0.89,0.12,,0.007,8651,8712
-D4 SDWPF turbine 24,1,Ridge-change,{'alpha': 10000.0},-0.5,-0.52,0.0264,-0.03,-0.06,-0.01,,0.007,8651,8712
-D4 SDWPF turbine 24,3,XGB-change,"{'max_depth': 4, 'min_child_weight': 1}",-1.0,-1.19,0.117,-0.19,-0.43,0.06,,0.007,8647,8710
-D4 SDWPF turbine 24,3,Ridge-change,{'alpha': 10000.0},0.18,0.15,0.667,-0.04,-0.1,0.01,0.81,0.007,8647,8710
-D4 SDWPF turbine 24,6,XGB-change,"{'max_depth': 2, 'min_child_weight': 20}",-0.27,-0.02,0.769,0.25,0.06,0.45,,0.008,8641,8707
-D4 SDWPF turbine 24,6,Ridge-change,{'alpha': 10000.0},0.36,0.31,0.669,-0.04,-0.18,0.06,0.88,0.008,8641,8707
-D5 Turkey SCADA T1,1,XGB-change,"{'max_depth': 4, 'min_child_weight': 1000}",1.13,1.17,4.67e-11,0.04,-0.16,0.3,1.03,0.025,12338,12656
-D5 Turkey SCADA T1,1,Ridge-change,{'alpha': 100.0},1.11,1.18,1.2e-13,0.07,-0.05,0.24,1.07,0.025,12338,12656
-D5 Turkey SCADA T1,3,XGB-change,"{'max_depth': 4, 'min_child_weight': 20}",1.69,1.8,1.4e-05,0.11,-0.28,0.64,1.07,0.026,12328,12656
-D5 Turkey SCADA T1,3,Ridge-change,{'alpha': 100.0},2.3,2.27,3.71e-13,-0.03,-0.2,0.16,0.99,0.026,12328,12656
-D5 Turkey SCADA T1,6,XGB-change,"{'max_depth': 4, 'min_child_weight': 1}",1.53,1.62,0.0189,0.09,-0.4,0.65,1.06,0.027,12313,12656
-D5 Turkey SCADA T1,6,Ridge-change,{'alpha': 100.0},2.48,2.53,1.1e-07,0.05,-0.21,0.35,1.02,0.027,12313,12656
