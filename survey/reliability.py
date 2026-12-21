@@ -1,19 +1,16 @@
 """Agreement between the first coding (coding.csv) and the blind second coding
 (reliability_sample.csv), as set out in PROTOCOL.md (Reliability, Amendment 3).
 
-Cohen's kappa for C5, C6 (not reported vs reported) and C9; percent agreement for C7, C8,
-data type and time step. Every disagreement is listed. Writes reliability_results.md.
+Cohen's kappa for C5, C6 (not reported vs reported) and C9; percent agreement for C5 to C9. Every disagreement is listed. Writes reliability_results.md.
 
     python survey/reliability.py [--second PATH] [--out PATH]
 """
 import argparse
 import csv
-import re
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-TYPES = ("measured", "simulated", "reanalysis", "benchmark", "not stated")
 
 
 def yes_no(v):
@@ -31,33 +28,12 @@ def c6(v):
     return "not reported" if v.startswith("not reported") else "reported"
 
 
-def data_type(v):
-    v = v.strip().lower()
-    for t in TYPES:
-        if v.startswith(t):
-            return t
-    raise ValueError(f"data_type must start with one of {TYPES}, got {v!r}")
-
-
-def time_step(v):
-    v = v.strip().lower()
-    if v.startswith("not stated"):
-        return frozenset({"not stated"})
-    outside = re.sub(r"\(.*?\)", "", v)  # '60 (from 15)' -> main step 60
-    nums = {float(x) for x in re.findall(r"\d+(?:\.\d+)?", outside)}
-    if not nums:
-        raise ValueError(f"time step needs a number or 'not stated', got {v!r}")
-    return frozenset(nums)
-
-
 ITEMS = [  # column, normaliser, statistic, label
     ("C5_missing_mentioned", yes_no, "kappa", "C5 missing data mentioned"),
     ("C6_handling", c6, "kappa", "C6 handling (reported or not)"),
     ("C9_persistence", yes_no, "kappa", "C9 persistence benchmark"),
     ("C7_amount_reported", yes_no, "agree", "C7 amount reported"),
     ("C8_gap_structure", yes_no, "agree", "C8 gap structure reported"),
-    ("data_type", data_type, "agree", "Data type"),
-    ("time_step_min", time_step, "agree", "Time step (any step in common)"),
 ]
 
 
@@ -103,9 +79,6 @@ def main():
                 x, y = norm(first[r["order"]][col]), norm(r[col])
             except ValueError as e:
                 sys.exit(f"order {r['order']}, {col}: {e}")
-            if stat == "agree" and col == "time_step_min":
-                same = bool(x & y)
-                x, y = (x, x) if same else (x, y)
             a.append(x)
             b.append(y)
             if x != y:

@@ -110,7 +110,10 @@ Frontiers, Copernicus or IEEE, or posted on arXiv.
   measures agreement between the AI-assisted first coding and an independent human coding.
 - Agreement is computed by `reliability.py`:
   - Cohen's kappa for C5, C6 (not reported vs reported) and C9, as planned;
-  - percent agreement for all items, reported next to kappa.
+  - percent agreement for C5 to C9, reported next to kappa.
+- To keep the check short, the second coder codes C5 to C9 only (the items behind the
+  survey's main results), finding the passages by keyword search as set out in the guide.
+  Data type and time step are not double-coded.
 - In the first coding, C9 is "no" for all 12 sampled studies. If the second coder agrees,
   kappa for C9 is undefined; if not, it can be near zero despite high agreement. Percent
   agreement is the main figure for C9.

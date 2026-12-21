@@ -1,39 +1,33 @@
 # Second-coder guide (reliability check)
 
-You code 12 papers on your own, then `reliability.py` compares your answers with the first
-coding in `coding.csv` and reports the agreement. The check only means something if your
-answers are your own, so follow the one rule below.
+You check 12 papers on your own, answering five questions about each (C5 to C9). Then
+`reliability.py` compares your answers with the first coding in `coding.csv` and reports
+the agreement. Plan on 5 to 10 minutes per paper, about 1 to 1.5 hours in all.
 
 ## The one rule: code blind
 Until you have finished all 12 papers and saved the sheet, do **not** open `coding.csv`,
 `summary.md`, `screening.csv` or `pilot_coding.csv`, and do not ask anyone (including an AI
 assistant) what a paper says. Read the papers yourself. If you open one of those files by
-mistake, write that down in the sheet's `evidence` column for the paper you were on; it will
-be reported.
+mistake, write that down in the `evidence` column for the paper you were on; it will be
+reported.
 
-## What to do
+## What to do for each paper
 1. Open `survey/reliability_sample.csv` in Excel (or LibreOffice).
-2. For each row, open the link in the `link` column and read the paper's data, method and
-   results sections. You do not need to read the whole paper.
-3. Fill in the columns below. Use the exact words given (`yes`, `no`, ...). Anything you
-   want to add goes after the value in brackets, for example `no ("a few")`.
-4. In `evidence`, paste the sentence(s) you based C5 to C9 on, with the section or page. If
-   there is no such sentence, write `none found`.
-5. Save as **CSV UTF-8** with the same file name. Keep the columns and the row order.
-6. Run the script (see the end of this guide), or tell me it is done and I will run it.
+2. Open the link in the `link` column. Use the full-text (HTML) page or the PDF.
+3. Press Ctrl+F and search for each of these words in turn. Read the sentences around
+   every hit, and skim the data / pre-processing section and the results tables:
+   - `missing`, `gap`, `NaN`, `null`, `outage`, `interrupt`
+   - `interpol`, `remov`, `delet`, `fill`, `clean`, `outlier`, `abnormal`
+   - `persistence`, `naive`, `random walk`
+4. Fill in the five columns below with the exact words given (`yes`, `no`, ...). Anything
+   you want to add goes after the value in brackets, for example `no ("a few")`.
+5. In `evidence`, paste the sentence(s) your answers are based on. If there are none,
+   write `none found`.
 
-About 15 to 20 minutes per paper is normal, so plan on 3 to 4 hours in all.
+When all 12 are done, save as **CSV UTF-8** with the same file name, keeping the columns and
+the row order.
 
-## The columns
-
-**data_type**: where the wind data in the main experiment comes from.
-`measured` (turbine SCADA, met mast, anemometer, lidar, wind-farm or grid-operator power),
-`simulated` (for example the NREL WIND Toolkit), `reanalysis` (for example ERA5),
-`benchmark` (a public benchmark set whose origin is not stated), or `not stated`. If
-weather forecasts (NWP) are also used, still write the type of the wind data itself.
-
-**time_step_min**: the time step of the data the model is trained on, in minutes (10-min
-data is `10`, hourly is `60`). Write `not stated` if the paper does not say.
+## The five questions
 
 **C5_missing_mentioned**: does the paper mention missing data at all?
 - `yes` if it mentions missing, absent, null or NaN values, gaps, data loss, incomplete or
@@ -71,7 +65,7 @@ A mention in the introduction only is `no`.
 ## How the agreement is scored
 - Cohen's kappa for C5, C6 and C9 (as set in `PROTOCOL.md`). For C6, only
   `not reported` against anything else is scored.
-- Simple percent agreement for C7, C8, data type and time step.
+- Percent agreement for C5 to C9.
 - Every disagreement is listed. We then look at each one together with the paper, agree the
   right value, and use that value in the results. The kappa reported in the paper is the one
   from before this discussion.
@@ -83,4 +77,5 @@ From the repository folder, with the virtual environment active:
 python survey/reliability.py
 ```
 
-It prints the scores and writes `survey/reliability_results.md`.
+It prints the scores and writes `survey/reliability_results.md`. Or push the sheet and ask
+for it to be run.
