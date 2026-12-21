@@ -16,3 +16,7 @@ onshore_wind.xlsx
 Wind Time Series Dataset*.xlsx
 gap_profile_rows.csv
 Wind Time Series Dataset*.csv
+survey/population.json
+survey/fulltext/
+sdwpf/
+turkey_scada/

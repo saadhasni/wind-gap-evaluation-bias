@@ -238,6 +238,14 @@ def load_dataset(key, interpolate=True):
     if key == 'D2':
         return load_wfip3_buoy(os.path.join(HERE, 'buoy_data'), height_m=38,
                                resample='10min', interpolate=interpolate)[0]
+    if key == 'D4':
+        from dataset_adapters import load_sdwpf
+        return load_sdwpf(os.path.join(HERE, 'sdwpf'),
+                          interpolate=interpolate)[0]
+    if key == 'D5':
+        from dataset_adapters import load_turkey_scada
+        return load_turkey_scada(os.path.join(HERE, 'turkey_scada'),
+                                 interpolate=interpolate)[0]
     return FP.load_onshore(HERE)
 
 
