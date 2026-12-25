@@ -121,3 +121,25 @@ Frontiers, Copernicus or IEEE, or posted on arXiv.
   Where a disagreement shows that a decision rule was applied unevenly, the rule is
   re-applied to all 60 studies and the changes are listed. The kappa values reported are
   those from before resolution.
+
+## Amendment 4 (2026-12-25): blind AI re-coding in place of a human second coder, recorded before it was run
+- The author could not code the 12-study sample. A blind human second coding (Amendment 3)
+  was therefore not done, and the manuscript says so.
+- In its place, a second AI coding run codes C5 to C9 for the same 12 studies
+  (`reliability_sample.csv`, seed 20261221):
+  - It is done by a new AI agent (Claude, Anthropic) started without the conversation in which
+    the first coding was done.
+  - The agent is given only a folder holding the 12 full texts as plain text, the C5 to C9
+    decision rules from `SECOND_CODER_GUIDE.md` and an empty sheet. It is told not to read
+    any other file or use the web.
+  - The agent works in the same container as the repository, so this is an instruction and
+    is not technically enforced.
+  - Every value must be backed by a verbatim quote from the text.
+- The result is reported as consistency between two independent AI coding runs, **not** as
+  inter-rater reliability between people.
+  - Kappa and percent agreement are computed by `reliability.py`, as in Amendment 3.
+  - Output files: `reliability_ai_rerun.csv` and `reliability_ai_rerun_results.md`.
+- Quotes from both runs are checked automatically against the full texts. The author checks
+  by hand that the quotes for at least 4 of the 12 studies appear in the published papers.
+- Disagreements are resolved against the paper's text, the resolved values are used, and
+  any rule that turns out to have been applied unevenly is re-applied to all 60 studies.
