@@ -74,20 +74,25 @@ to its supplementary material.
 | - | `run_literature_datasets.py` | Table 3 arms, decomposition and Eq. (2) check on two public records used in the surveyed literature: D4 SDWPF turbine 24 and D5 Turkish SCADA T1, with and without short-gap filling, at the default lags and at a one-day window (`literature_aligned.csv`, `literature_decomposition.csv`, `literature_mixture.csv`, `literature_window144.csv`, `literature_records.csv`; data in `data/README.md`) | ~3 min |
 | - | `run_stronger_models.py` | Arms A and C with two models that predict the change from the current value (XGBoost and ridge), settings tuned on a validation block at the end of the gap-aware training set and applied to both arms; skill, DM test against persistence and the bias with its block-bootstrap interval for every record present (`stronger_models.csv`) | ~2 min per record |
 | - | `run_imputation.py` | Imputation versus deletion on the Table 3 window: every gap filled (linear or forward fill), model trained on the filled series and scored on all test origins, on observed targets only, and on the gap-aware rows; the imputation bias split into a training effect and a scoring effect (`imputation_comparison.csv`) | ~1 min per record |
+| - | `run_literature_window144_decompose.py` | D4 and D5 at a one-day window (W = 144): the difference split into input effect, training effect and scoring bias (`literature_window144_decomposition.csv`; JRSE version, Sec. IV E and Table S15) | a few minutes per record |
+| - | `make_fig_survey.py` | JRSE version, **Fig. 1**: shares of the 60 surveyed studies that report or do each item, with Wilson intervals, from `survey/coding.csv` (`Figure_survey.pdf`) | seconds |
 | 20 | `make_paper_numbers.py` | `paper_numbers.csv`: numbers quoted in the text, collected from the CSVs (run last) | seconds |
 
-The figure files keep their original names, which no longer follow the figure numbers:
+The figure files keep their original names, which no longer follow the figure numbers. The step table above uses the numbering of the earlier manuscript; the version prepared for the Journal of Renewable and Sustainable Energy (JRSE) renumbers tables and figures as follows.
 
-| File | Figure in the paper |
-|---|---|
-| `Figure_gap_example.pdf` | Fig. 1 (one outage in D3 and the forecast times it removes) |
-| `Figure_1.pdf` | Fig. 2 (the four configurations) |
-| `Figure_5.pdf` | Fig. 3 (error inflation and scoring bias) |
-| `Figure_3.pdf` | Fig. 4 (controlled gap injection) |
-| `Figure_7.pdf` | Fig. 5 (exposure and bias in the injected runs) |
-| `Figure_exposure.pdf` | Fig. S1 (forecast times kept by the gap-aware protocol) |
-| `Figure_window_depth.pdf` | Fig. S2 (protocol difference against window depth) |
-| `Figure_2.pdf` | Fig. S3 (error by distance from a gap) |
+| File | Earlier manuscript | JRSE version |
+|---|---|---|
+| `Figure_survey.pdf` | - | Fig. 1 (literature survey) |
+| `Figure_gap_example.pdf` | Fig. 1 | Fig. 2 (one outage in D3 and the forecast times it removes) |
+| `Figure_1.pdf` | Fig. 2 | Fig. 3 (the four configurations) |
+| `Figure_5.pdf` | Fig. 3 | Fig. 4 (error inflation and scoring bias) |
+| `Figure_3.pdf` | Fig. 4 | Fig. 5 (controlled gap injection) |
+| `Figure_7.pdf` | Fig. 5 | Fig. 6 (exposure and bias in the injected runs) |
+| `Figure_exposure.pdf` | Fig. S1 | Fig. S1 (forecast times kept by the gap-aware protocol) |
+| `Figure_window_depth.pdf` | Fig. S2 | Fig. S2 (protocol difference against window depth) |
+| `Figure_2.pdf` | Fig. S3 | not used (error by distance from a gap) |
+
+Tables: earlier Tables 1-5 are JRSE Tables II-VI (Table 3 is Table IV). JRSE Table I is the survey (`survey/summary.md`), Table VII the stronger models (`stronger_models.csv`) and Table VIII imputation (`imputation_comparison.csv`). Supplementary Sections S1-S12 keep their numbers; S13 (survey), S14 (D4 and D5), S15 (stronger models) and S16 (imputation) are new.
 
 **Names in the code.** The paper calls the two ways of handling gaps *gap-aware* and
 *gap-ignoring*; the code and result files call them `honest` and `naive`. The paper labels the
