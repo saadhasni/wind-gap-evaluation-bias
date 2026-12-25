@@ -10,8 +10,8 @@ Date: 2026-12-25. Method: PROTOCOL.md, Amendment 4.
 - The second run was scored against the first coding as it stood before any discussion, with
   `reliability.py` (`reliability_ai_rerun_results.md`).
 - Every quote was checked against the full texts with `check_quotes.py`.
-- The author checks by hand that the quotes for at least 4 studies appear in the published
-  papers (still to do; see the end of this file).
+- The author checked by hand that the quotes for 4 studies appear in the published papers
+  (see the end of this file).
 
 The figures below are agreement between two independent model-based coding runs.
 
@@ -87,7 +87,7 @@ The full texts were searched by keyword, and every hit was read.
 | C10 skill vs persistence | 11 (18 %) | 12 (20 %, CI 12–32 %) |
 | Exposed | 40 (67 %) | 40 (67 %) |
 
-## Still to do by the author
-Open the papers for studies 21, 28, 59 and 139 (links in `reliability_sample.csv`). Confirm
-that the quoted sentences in `reliability_ai_rerun.csv` and in `coding.csv` appear in the
-published versions. Record the result here.
+## Check by the author against the published papers
+On 2026-12-25 the author opened the published papers for studies 21, 28, 59 and 139 (links in
+`reliability_sample.csv`). The author confirmed that the quoted sentences in
+`reliability_ai_rerun.csv` appear in them.

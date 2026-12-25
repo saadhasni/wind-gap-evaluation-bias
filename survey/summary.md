@@ -80,8 +80,8 @@ says missing values were "handled" without saying how, and the other does not me
   shares overstate the problem for the field as a whole.
 - Reliability is the agreement between two independent model-based coding runs on 12
   studies: 57 of 60 values agree (C5 kappa 0.82, C6 1.00, C9 92 % agreement), and every
-  quote was matched to the full texts. The three disagreements were resolved against the
-  text, and the rules behind them re-applied to all 60 studies (`reliability_resolution.md`).
+  quote was matched to the full texts (for 4 studies, also checked by the author against the
+  published papers). The three disagreements were resolved against the text, and the rules behind them re-applied to all 60 studies (`reliability_resolution.md`).
 - Coding is based on what the paper states; a study may handle gaps well and not say so.
   The survey measures reporting, not the actual practice.
 
