@@ -1,9 +1,9 @@
 # Survey results: how wind forecasting studies handle and report missing data
 
-Status 2026-12-25: sample complete (60 studies). Studies were coded with a large language
-model (Claude, Anthropic) against a fixed codebook, each value linked to a verbatim quote
-(PROTOCOL.md, Amendments 3 and 4). A second, independent coding run checked 12 studies; the
-results below use the values after its disagreements were resolved
+Status 2026-12-25: sample complete (60 studies). Studies were coded in a model-assisted
+coding run (a large language model; tool named in PROTOCOL.md, Amendment 3) against a fixed
+codebook, each value linked to a verbatim quote. A second, independent coding run checked
+12 studies; the results below use the values after its disagreements were resolved
 (`reliability_resolution.md`).
 
 ## Sample
