@@ -52,6 +52,8 @@ def main():
     ap.add_argument("--second", default=HERE / "reliability_sample.csv")
     ap.add_argument("--first", default=HERE / "coding.csv")
     ap.add_argument("--out", default=HERE / "reliability_results.md")
+    ap.add_argument("--coder", default="the second coder",
+                    help="who did the second coding, for the report header")
     args = ap.parse_args()
 
     first = {r["order"]: r for r in csv.DictReader(open(args.first, encoding="utf-8-sig"))}
@@ -75,7 +77,7 @@ def main():
         sys.exit("Second coding incomplete:\n  " + "\n  ".join(errors))
 
     lines = ["# Reliability check", "",
-             f"{len(second)} studies coded blind by the second coder and compared with "
+             f"{len(second)} studies coded blind by {args.coder} and compared with "
              "the first coding (before any discussion).", "",
              "| Item | Agreement | Cohen's kappa |", "|---|---|---|"]
     disagreements = []

@@ -1,9 +1,9 @@
 # Survey results: how wind forecasting studies handle and report missing data
 
-Status 2026-12-21: sample complete (60 studies). The first coding was done with an AI
-assistant from the full texts (PROTOCOL.md, Amendment 3). The blind human second coding of
-12 studies (`reliability_sample.csv`, seed 20261221; `SECOND_CODER_GUIDE.md`) is still to
-be done, so these numbers may change slightly after disagreements are resolved.
+Status 2026-12-25: sample complete (60 studies). The first coding was done with an AI
+assistant from the full texts. A second, independent AI coding run checked 12 studies; there
+was no human second coder (PROTOCOL.md, Amendments 3 and 4). The results below use the
+values after its disagreements were resolved (`reliability_resolution.md`).
 
 ## Sample
 
@@ -25,12 +25,12 @@ open-access population, 43 % of the frame, 73 % of the sample) and has few Elsev
 
 | Item | Studies | Share (95 % CI) |
 |---|---|---|
-| Mention missing or invalid data at all (C5) | 26 | 43 % (32–56 %) |
-| Report how much data is missing (C7) | 2 | 3 % (1–11 %) |
+| Mention missing data at all (C5) | 24 | 40 % (29–53 %) |
+| Report how much data is missing or removed (C7) | 3 | 5 % (2–14 %) |
 | Report gap structure: lengths, timing, longest gap (C8) | 0 | 0 % (0–6 %) |
 | Fully reported (C5, C7 and C8 all yes) | 0 | 0 % (0–6 %) |
-| Include a persistence baseline (C9) | 12 | 20 % (12–32 %) |
-| Report skill relative to persistence (C10) | 11 | 18 % (11–30 %) |
+| Include a persistence baseline (C9) | 14 | 23 % (14–35 %) |
+| Report skill relative to persistence (C10) | 12 | 20 % (12–32 %) |
 | Data public (C2) | 21 | 35 % (24–48 %) |
 | Code public (C12) | 2 | 3 % (1–11 %) |
 | **Exposed** to the gap-ignoring shortcut (protocol definition) | 40 | 67 % (54–77 %) |
@@ -64,12 +64,12 @@ says missing values were "handled" without saying how, and the other does not me
 
 ## What this means for the paper
 
-- Missing data are mentioned by fewer than half of studies, quantified by 3 %, and
+- Missing data are mentioned by fewer than half of studies, quantified by 5 %, and
   described by gap structure in none. A reader cannot tell from almost any paper whether its
   lagged inputs span gaps.
 - Two in three studies are exposed to the shortcut the paper measures (deleting rows, then
   building lags by counting rows), and only 2 in 60 evaluate in a gap-aware way.
-- Only one in five compares against persistence, which is the baseline the paper uses to
+- Fewer than one in four compare against persistence, which is the baseline the paper uses to
   judge skill.
 
 ## Limitations
@@ -77,7 +77,10 @@ says missing values were "handled" without saying how, and the other does not me
 - Open-access frame only: MDPI-heavy, and Elsevier, Springer, Wiley and Nature papers are
   missing (Amendments 1 and 2). If subscription journals report missing data better, these
   shares overstate the problem for the field as a whole.
-- AI-assisted first coding only so far; the blind human reliability check is pending.
+- No human second coder. Reliability is the agreement between two independent AI coding runs
+  on 12 studies: 57 of 60 values agree (C5 kappa 0.82, C6 1.00, C9 92 % agreement), and every
+  quote was matched to the full texts. The three disagreements were resolved against the
+  text, and the rules behind them re-applied to all 60 studies (`reliability_resolution.md`).
 - Coding is based on what the paper states; a study may handle gaps well and not say so.
   The survey measures reporting, not the actual practice.
 
