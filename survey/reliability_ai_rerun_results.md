@@ -1,6 +1,6 @@
 # Reliability check
 
-12 studies coded blind by a second, independent AI coding run (PROTOCOL.md, Amendment 4) and compared with the first coding (before any discussion).
+12 studies coded blind by a second, independent model-based coding run (PROTOCOL.md, Amendment 4) and compared with the first coding (before any discussion).
 
 | Item | Agreement | Cohen's kappa |
 |---|---|---|

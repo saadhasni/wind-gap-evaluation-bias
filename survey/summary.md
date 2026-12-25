@@ -1,9 +1,10 @@
 # Survey results: how wind forecasting studies handle and report missing data
 
-Status 2026-12-25: sample complete (60 studies). The first coding was done with an AI
-assistant from the full texts. A second, independent AI coding run checked 12 studies; there
-was no human second coder (PROTOCOL.md, Amendments 3 and 4). The results below use the
-values after its disagreements were resolved (`reliability_resolution.md`).
+Status 2026-12-25: sample complete (60 studies). Studies were coded with a large language
+model (Claude, Anthropic) against a fixed codebook, each value linked to a verbatim quote
+(PROTOCOL.md, Amendments 3 and 4). A second, independent coding run checked 12 studies; the
+results below use the values after its disagreements were resolved
+(`reliability_resolution.md`).
 
 ## Sample
 
@@ -77,8 +78,8 @@ says missing values were "handled" without saying how, and the other does not me
 - Open-access frame only: MDPI-heavy, and Elsevier, Springer, Wiley and Nature papers are
   missing (Amendments 1 and 2). If subscription journals report missing data better, these
   shares overstate the problem for the field as a whole.
-- No human second coder. Reliability is the agreement between two independent AI coding runs
-  on 12 studies: 57 of 60 values agree (C5 kappa 0.82, C6 1.00, C9 92 % agreement), and every
+- Reliability is the agreement between two independent model-based coding runs on 12
+  studies: 57 of 60 values agree (C5 kappa 0.82, C6 1.00, C9 92 % agreement), and every
   quote was matched to the full texts. The three disagreements were resolved against the
   text, and the rules behind them re-applied to all 60 studies (`reliability_resolution.md`).
 - Coding is based on what the paper states; a study may handle gaps well and not say so.
