@@ -98,3 +98,26 @@ Frontiers, Copernicus or IEEE, or posted on arXiv.
 - Two Copernicus records (orders 89 and 141) are hosted on journal sites the survey's network
   could not reach (gmd.copernicus.org, asr.copernicus.org). They are logged as E5.
 - The 60th inclusion was reached at order 144; records after it were not screened.
+
+## Amendment 3 (2026-12-21): who codes, recorded before the second coding
+- The study has a single author, so there is no co-author to act as second coder.
+- **First coding:** the 60 included studies were coded with an AI assistant (Claude, Anthropic)
+  working from the full texts. Every value is backed by a quoted passage in the `evidence`
+  column. The manuscript states this.
+- **Second coding:** the author codes the 12-study reliability sample (`reliability_sample.csv`,
+  seed 20261221) blind, from the papers themselves, without seeing `coding.csv` or the
+  survey results and without AI help, following `SECOND_CODER_GUIDE.md`. The check therefore
+  measures agreement between the AI-assisted first coding and an independent human coding.
+- Agreement is computed by `reliability.py`:
+  - Cohen's kappa for C5, C6 (not reported vs reported) and C9, as planned;
+  - percent agreement for C5 to C9, reported next to kappa.
+- To keep the check short, the second coder codes C5 to C9 only (the items behind the
+  survey's main results), finding the passages by keyword search as set out in the guide.
+  Data type and time step are not double-coded.
+- In the first coding, C9 is "no" for all 12 sampled studies. If the second coder agrees,
+  kappa for C9 is undefined; if not, it can be near zero despite high agreement. Percent
+  agreement is the main figure for C9.
+- Disagreements are resolved against the paper's text, and the resolved values are used.
+  Where a disagreement shows that a decision rule was applied unevenly, the rule is
+  re-applied to all 60 studies and the changes are listed. The kappa values reported are
+  those from before resolution.

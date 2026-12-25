@@ -1,8 +1,9 @@
 # Survey results: how wind forecasting studies handle and report missing data
 
-Status 2026-12-20: sample complete (60 studies), coded by the first coder. The second-coder
-check (12 studies, `reliability_sample.csv`, drawn with seed 20261221) is still to be done,
-so these numbers may change slightly after disagreements are resolved.
+Status 2026-12-21: sample complete (60 studies). The first coding was done with an AI
+assistant from the full texts (PROTOCOL.md, Amendment 3). The blind human second coding of
+12 studies (`reliability_sample.csv`, seed 20261221; `SECOND_CODER_GUIDE.md`) is still to
+be done, so these numbers may change slightly after disagreements are resolved.
 
 ## Sample
 
@@ -76,7 +77,7 @@ says missing values were "handled" without saying how, and the other does not me
 - Open-access frame only: MDPI-heavy, and Elsevier, Springer, Wiley and Nature papers are
   missing (Amendments 1 and 2). If subscription journals report missing data better, these
   shares overstate the problem for the field as a whole.
-- One coder so far; the reliability check is pending.
+- AI-assisted first coding only so far; the blind human reliability check is pending.
 - Coding is based on what the paper states; a study may handle gaps well and not say so.
   The survey measures reporting, not the actual practice.
 
