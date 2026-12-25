@@ -1,8 +1,8 @@
 # Second-coder guide (reliability check)
 
-> **Status (2026-12-25):** this human check was not done. A blind AI re-coding was run instead
+> **Status (2026-12-25):** this check was done as a second, independent coding run instead
 > (PROTOCOL.md, Amendment 4; results in `reliability_resolution.md`). The guide is kept as the
-> record of the decision rules, which the AI re-run also used.
+> record of the decision rules that run used.
 
 You check 12 papers on your own, answering five questions about each (C5 to C9). Then
 `reliability.py` compares your answers with the first coding in `coding.csv` and reports

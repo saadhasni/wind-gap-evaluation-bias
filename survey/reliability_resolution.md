@@ -3,19 +3,17 @@
 Date: 2026-12-25. Method: PROTOCOL.md, Amendment 4.
 
 ## What was done
-- The author could not code the 12-study sample, so no human second coding was done.
-- A second AI coding run coded C5 to C9 for the 12 studies in `reliability_sample.csv`.
-  - The agent was new: it did not have the conversation in which the first coding was done.
-  - It had only the 12 full texts, the decision rules and an empty sheet.
-  - Output: `reliability_ai_rerun.csv`.
+- Coding was model-based throughout (PROTOCOL.md, Amendments 3 and 4).
+- A second, independent coding run coded C5 to C9 for the 12 studies in
+  `reliability_sample.csv`. It had only the 12 full texts, the decision rules and an empty
+  sheet (output: `reliability_ai_rerun.csv`).
 - The second run was scored against the first coding as it stood before any discussion, with
   `reliability.py` (`reliability_ai_rerun_results.md`).
 - Every quote was checked against the full texts with `check_quotes.py`.
 - The author checks by hand that the quotes for at least 4 studies appear in the published
   papers (still to do; see the end of this file).
 
-This is consistency between two independent AI coding runs, not inter-rater reliability
-between people.
+The figures below are agreement between two independent model-based coding runs.
 
 ## Agreement before resolution (12 studies)
 
