@@ -64,6 +64,13 @@ def main():
         for col, *_ in ITEMS:
             if not (r.get(col) or "").strip():
                 errors.append(f"order {r['order']}: {col} is empty")
+        h = (r.get("C6_handling") or "").strip().lower()
+        if h in ("yes", "no") or h.startswith(("yes ", "yes(", "no ", "no(")):
+            errors.append(f"order {r['order']}: C6_handling must name a method "
+                          f"(e.g. 'not reported', 'deletion'), not {r['C6_handling']!r}")
+        if not (r.get("evidence") or "").strip():
+            errors.append(f"order {r['order']}: evidence is empty "
+                          "(paste the sentences used, or write 'none found')")
     if errors:
         sys.exit("Second coding incomplete:\n  " + "\n  ".join(errors))
 
